@@ -1,0 +1,13 @@
+reportlab
+python-docx
+Pillow
+PyPDF2
+pdfplumber
+PyMuPDF
+docx2pdf
+reportlab
+fpdf
+pandas
+pyinstaller
+pyzipper
+python-dotenv
